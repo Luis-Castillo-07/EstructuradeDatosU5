@@ -1,0 +1,15 @@
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\bin\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.exe
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\bin\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.deps.json
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\bin\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.runtimeconfig.json
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\bin\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.dll
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\bin\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.pdb
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.AssemblyInfoInputs.cache
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.AssemblyInfo.cs
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.csproj.CoreCompileInputs.cache
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.sourcelink.json
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.dll
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\refint\Proyecto1_OrdenamientoEstadisticas.dll
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.pdb
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\Proyecto1_OrdenamientoEstadisticas.genruntimeconfig.cache
+C:\Users\luisg\OneDrive\Escritorio\Unidad 5\Proyecto1_OrdenamientoEstadisticas\obj\Debug\net10.0\ref\Proyecto1_OrdenamientoEstadisticas.dll
